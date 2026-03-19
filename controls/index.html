@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Controls</title>
+    <style>
+      html,
+      body {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        background: transparent;
+        overflow: hidden;
+      }
+
+      /* ensure no scrollbars appear in this tiny overlay window */
+      ::-webkit-scrollbar {
+        width: 0;
+        height: 0;
+      }
+
+      button {
+        width: 44px;
+        height: 44px;
+        border: none;
+        border-radius: 10px;
+        background: rgba(0, 0, 0, 0.55);
+        color: #fff;
+        font-size: 20px;
+        line-height: 44px;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background: rgba(0, 0, 0, 0.75);
+      }
+
+      button:active {
+        transform: translateY(1px);
+      }
+    </style>
+  </head>
+  <body>
+    <button id="close" aria-label="Close">✕</button>
+
+    <script>
+      document.getElementById('close').addEventListener('click', () => {
+        window.kiosk.close();
+      });
+    </script>
+  </body>
+</html>

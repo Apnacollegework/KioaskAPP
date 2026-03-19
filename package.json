@@ -1,0 +1,41 @@
+{
+  "name": "kiosk-app",
+  "version": "1.0.0",
+  "description": "JustTrack kiosk wrapper",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {},
+  "devDependencies": {
+    "electron": "^41.0.3",
+    "electron-builder": "^26.0.19"
+  },
+  "build": {
+    "appId": "com.example.kioskapp",
+    "productName": "KioskApp",
+    "files": [
+      "**/*"
+    ],
+    "toolsets": {
+      "winCodeSign": "1.1.0"
+    },
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "signAndEditExecutable": false,
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    }
+  }
+}
